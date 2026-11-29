@@ -4,11 +4,13 @@
 ## Tree
 |  |
 | ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/sairamnarishetti/leetcode/tree/master/0094-binary-tree-inorder-traversal) |
 | [0098-validate-binary-search-tree](https://github.com/sairamnarishetti/leetcode/tree/master/0098-validate-binary-search-tree) |
 | [0100-same-tree](https://github.com/sairamnarishetti/leetcode/tree/master/0100-same-tree) |
 ## Depth-First Search
 |  |
 | ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/sairamnarishetti/leetcode/tree/master/0094-binary-tree-inorder-traversal) |
 | [0098-validate-binary-search-tree](https://github.com/sairamnarishetti/leetcode/tree/master/0098-validate-binary-search-tree) |
 | [0100-same-tree](https://github.com/sairamnarishetti/leetcode/tree/master/0100-same-tree) |
 ## Breadth-First Search
@@ -18,6 +20,7 @@
 ## Binary Tree
 |  |
 | ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/sairamnarishetti/leetcode/tree/master/0094-binary-tree-inorder-traversal) |
 | [0098-validate-binary-search-tree](https://github.com/sairamnarishetti/leetcode/tree/master/0098-validate-binary-search-tree) |
 | [0100-same-tree](https://github.com/sairamnarishetti/leetcode/tree/master/0100-same-tree) |
 ## Array
@@ -69,4 +72,8 @@
 |  |
 | ------- |
 | [0197-rising-temperature](https://github.com/sairamnarishetti/leetcode/tree/master/0197-rising-temperature) |
+## Stack
+|  |
+| ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/sairamnarishetti/leetcode/tree/master/0094-binary-tree-inorder-traversal) |
 <!---LeetCode Topics End-->
