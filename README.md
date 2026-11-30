@@ -26,6 +26,7 @@
 ## Array
 |  |
 | ------- |
+| [0078-subsets](https://github.com/sairamnarishetti/leetcode/tree/master/0078-subsets) |
 | [1480-running-sum-of-1d-array](https://github.com/sairamnarishetti/leetcode/tree/master/1480-running-sum-of-1d-array) |
 | [1672-richest-customer-wealth](https://github.com/sairamnarishetti/leetcode/tree/master/1672-richest-customer-wealth) |
 | [1920-build-array-from-permutation](https://github.com/sairamnarishetti/leetcode/tree/master/1920-build-array-from-permutation) |
@@ -76,4 +77,12 @@
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/sairamnarishetti/leetcode/tree/master/0094-binary-tree-inorder-traversal) |
+## Backtracking
+|  |
+| ------- |
+| [0078-subsets](https://github.com/sairamnarishetti/leetcode/tree/master/0078-subsets) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0078-subsets](https://github.com/sairamnarishetti/leetcode/tree/master/0078-subsets) |
 <!---LeetCode Topics End-->
