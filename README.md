@@ -27,6 +27,7 @@
 |  |
 | ------- |
 | [0078-subsets](https://github.com/sairamnarishetti/leetcode/tree/master/0078-subsets) |
+| [0455-assign-cookies](https://github.com/sairamnarishetti/leetcode/tree/master/0455-assign-cookies) |
 | [0717-1-bit-and-2-bit-characters](https://github.com/sairamnarishetti/leetcode/tree/master/0717-1-bit-and-2-bit-characters) |
 | [1480-running-sum-of-1d-array](https://github.com/sairamnarishetti/leetcode/tree/master/1480-running-sum-of-1d-array) |
 | [1672-richest-customer-wealth](https://github.com/sairamnarishetti/leetcode/tree/master/1672-richest-customer-wealth) |
@@ -92,4 +93,20 @@
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/sairamnarishetti/leetcode/tree/master/0069-sqrtx) |
+## Two Pointers
+|  |
+| ------- |
+| [0455-assign-cookies](https://github.com/sairamnarishetti/leetcode/tree/master/0455-assign-cookies) |
+## Greedy
+|  |
+| ------- |
+| [0455-assign-cookies](https://github.com/sairamnarishetti/leetcode/tree/master/0455-assign-cookies) |
+## Sorting
+|  |
+| ------- |
+| [0455-assign-cookies](https://github.com/sairamnarishetti/leetcode/tree/master/0455-assign-cookies) |
+## Quicksort
+|  |
+| ------- |
+| [0455-assign-cookies](https://github.com/sairamnarishetti/leetcode/tree/master/0455-assign-cookies) |
 <!---LeetCode Topics End-->
