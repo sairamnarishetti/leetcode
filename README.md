@@ -27,6 +27,7 @@
 |  |
 | ------- |
 | [0078-subsets](https://github.com/sairamnarishetti/leetcode/tree/master/0078-subsets) |
+| [0152-maximum-product-subarray](https://github.com/sairamnarishetti/leetcode/tree/master/0152-maximum-product-subarray) |
 | [0455-assign-cookies](https://github.com/sairamnarishetti/leetcode/tree/master/0455-assign-cookies) |
 | [0717-1-bit-and-2-bit-characters](https://github.com/sairamnarishetti/leetcode/tree/master/0717-1-bit-and-2-bit-characters) |
 | [1480-running-sum-of-1d-array](https://github.com/sairamnarishetti/leetcode/tree/master/1480-running-sum-of-1d-array) |
@@ -121,4 +122,8 @@
 |  |
 | ------- |
 | [2248-intersection-of-multiple-arrays](https://github.com/sairamnarishetti/leetcode/tree/master/2248-intersection-of-multiple-arrays) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0152-maximum-product-subarray](https://github.com/sairamnarishetti/leetcode/tree/master/0152-maximum-product-subarray) |
 <!---LeetCode Topics End-->
