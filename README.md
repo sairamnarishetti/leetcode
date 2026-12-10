@@ -28,6 +28,7 @@
 | ------- |
 | [0035-search-insert-position](https://github.com/sairamnarishetti/leetcode/tree/master/0035-search-insert-position) |
 | [0078-subsets](https://github.com/sairamnarishetti/leetcode/tree/master/0078-subsets) |
+| [0136-single-number](https://github.com/sairamnarishetti/leetcode/tree/master/0136-single-number) |
 | [0152-maximum-product-subarray](https://github.com/sairamnarishetti/leetcode/tree/master/0152-maximum-product-subarray) |
 | [0455-assign-cookies](https://github.com/sairamnarishetti/leetcode/tree/master/0455-assign-cookies) |
 | [0717-1-bit-and-2-bit-characters](https://github.com/sairamnarishetti/leetcode/tree/master/0717-1-bit-and-2-bit-characters) |
@@ -94,6 +95,7 @@
 |  |
 | ------- |
 | [0078-subsets](https://github.com/sairamnarishetti/leetcode/tree/master/0078-subsets) |
+| [0136-single-number](https://github.com/sairamnarishetti/leetcode/tree/master/0136-single-number) |
 ## Newton's Method
 |  |
 | ------- |
