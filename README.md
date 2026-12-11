@@ -7,22 +7,26 @@
 | [0094-binary-tree-inorder-traversal](https://github.com/sairamnarishetti/leetcode/tree/master/0094-binary-tree-inorder-traversal) |
 | [0098-validate-binary-search-tree](https://github.com/sairamnarishetti/leetcode/tree/master/0098-validate-binary-search-tree) |
 | [0100-same-tree](https://github.com/sairamnarishetti/leetcode/tree/master/0100-same-tree) |
+| [0112-path-sum](https://github.com/sairamnarishetti/leetcode/tree/master/0112-path-sum) |
 ## Depth-First Search
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/sairamnarishetti/leetcode/tree/master/0094-binary-tree-inorder-traversal) |
 | [0098-validate-binary-search-tree](https://github.com/sairamnarishetti/leetcode/tree/master/0098-validate-binary-search-tree) |
 | [0100-same-tree](https://github.com/sairamnarishetti/leetcode/tree/master/0100-same-tree) |
+| [0112-path-sum](https://github.com/sairamnarishetti/leetcode/tree/master/0112-path-sum) |
 ## Breadth-First Search
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/sairamnarishetti/leetcode/tree/master/0100-same-tree) |
+| [0112-path-sum](https://github.com/sairamnarishetti/leetcode/tree/master/0112-path-sum) |
 ## Binary Tree
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/sairamnarishetti/leetcode/tree/master/0094-binary-tree-inorder-traversal) |
 | [0098-validate-binary-search-tree](https://github.com/sairamnarishetti/leetcode/tree/master/0098-validate-binary-search-tree) |
 | [0100-same-tree](https://github.com/sairamnarishetti/leetcode/tree/master/0100-same-tree) |
+| [0112-path-sum](https://github.com/sairamnarishetti/leetcode/tree/master/0112-path-sum) |
 ## Array
 |  |
 | ------- |
