@@ -63,6 +63,7 @@
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/sairamnarishetti/leetcode/tree/master/0069-sqrtx) |
+| [0070-climbing-stairs](https://github.com/sairamnarishetti/leetcode/tree/master/0070-climbing-stairs) |
 | [3360-stone-removal-game](https://github.com/sairamnarishetti/leetcode/tree/master/3360-stone-removal-game) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/sairamnarishetti/leetcode/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Sliding Window
@@ -133,5 +134,10 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/sairamnarishetti/leetcode/tree/master/0070-climbing-stairs) |
 | [0152-maximum-product-subarray](https://github.com/sairamnarishetti/leetcode/tree/master/0152-maximum-product-subarray) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/sairamnarishetti/leetcode/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
