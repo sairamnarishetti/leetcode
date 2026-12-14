@@ -33,6 +33,7 @@
 | [0035-search-insert-position](https://github.com/sairamnarishetti/leetcode/tree/master/0035-search-insert-position) |
 | [0078-subsets](https://github.com/sairamnarishetti/leetcode/tree/master/0078-subsets) |
 | [0136-single-number](https://github.com/sairamnarishetti/leetcode/tree/master/0136-single-number) |
+| [0139-word-break](https://github.com/sairamnarishetti/leetcode/tree/master/0139-word-break) |
 | [0152-maximum-product-subarray](https://github.com/sairamnarishetti/leetcode/tree/master/0152-maximum-product-subarray) |
 | [0455-assign-cookies](https://github.com/sairamnarishetti/leetcode/tree/master/0455-assign-cookies) |
 | [0717-1-bit-and-2-bit-characters](https://github.com/sairamnarishetti/leetcode/tree/master/0717-1-bit-and-2-bit-characters) |
@@ -52,6 +53,7 @@
 ## String
 |  |
 | ------- |
+| [0139-word-break](https://github.com/sairamnarishetti/leetcode/tree/master/0139-word-break) |
 | [1844-replace-all-digits-with-characters](https://github.com/sairamnarishetti/leetcode/tree/master/1844-replace-all-digits-with-characters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/sairamnarishetti/leetcode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [3884-first-matching-character-from-both-ends](https://github.com/sairamnarishetti/leetcode/tree/master/3884-first-matching-character-from-both-ends) |
@@ -127,6 +129,7 @@
 ## Hash Table
 |  |
 | ------- |
+| [0139-word-break](https://github.com/sairamnarishetti/leetcode/tree/master/0139-word-break) |
 | [2248-intersection-of-multiple-arrays](https://github.com/sairamnarishetti/leetcode/tree/master/2248-intersection-of-multiple-arrays) |
 ## Counting
 |  |
@@ -136,9 +139,19 @@
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/sairamnarishetti/leetcode/tree/master/0070-climbing-stairs) |
+| [0139-word-break](https://github.com/sairamnarishetti/leetcode/tree/master/0139-word-break) |
 | [0152-maximum-product-subarray](https://github.com/sairamnarishetti/leetcode/tree/master/0152-maximum-product-subarray) |
 ## Memoization
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/sairamnarishetti/leetcode/tree/master/0070-climbing-stairs) |
+| [0139-word-break](https://github.com/sairamnarishetti/leetcode/tree/master/0139-word-break) |
+## Trie
+|  |
+| ------- |
+| [0139-word-break](https://github.com/sairamnarishetti/leetcode/tree/master/0139-word-break) |
+## Brute-Force Search
+|  |
+| ------- |
+| [0139-word-break](https://github.com/sairamnarishetti/leetcode/tree/master/0139-word-break) |
 <!---LeetCode Topics End-->
