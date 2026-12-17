@@ -30,6 +30,7 @@
 ## Array
 |  |
 | ------- |
+| [0027-remove-element](https://github.com/sairamnarishetti/leetcode/tree/master/0027-remove-element) |
 | [0035-search-insert-position](https://github.com/sairamnarishetti/leetcode/tree/master/0035-search-insert-position) |
 | [0078-subsets](https://github.com/sairamnarishetti/leetcode/tree/master/0078-subsets) |
 | [0136-single-number](https://github.com/sairamnarishetti/leetcode/tree/master/0136-single-number) |
@@ -111,6 +112,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0027-remove-element](https://github.com/sairamnarishetti/leetcode/tree/master/0027-remove-element) |
 | [0455-assign-cookies](https://github.com/sairamnarishetti/leetcode/tree/master/0455-assign-cookies) |
 | [3884-first-matching-character-from-both-ends](https://github.com/sairamnarishetti/leetcode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Greedy
