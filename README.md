@@ -32,6 +32,7 @@
 | ------- |
 | [0027-remove-element](https://github.com/sairamnarishetti/leetcode/tree/master/0027-remove-element) |
 | [0035-search-insert-position](https://github.com/sairamnarishetti/leetcode/tree/master/0035-search-insert-position) |
+| [0048-rotate-image](https://github.com/sairamnarishetti/leetcode/tree/master/0048-rotate-image) |
 | [0078-subsets](https://github.com/sairamnarishetti/leetcode/tree/master/0078-subsets) |
 | [0136-single-number](https://github.com/sairamnarishetti/leetcode/tree/master/0136-single-number) |
 | [0139-word-break](https://github.com/sairamnarishetti/leetcode/tree/master/0139-word-break) |
@@ -50,6 +51,7 @@
 ## Matrix
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/sairamnarishetti/leetcode/tree/master/0048-rotate-image) |
 | [1672-richest-customer-wealth](https://github.com/sairamnarishetti/leetcode/tree/master/1672-richest-customer-wealth) |
 ## String
 |  |
@@ -66,6 +68,7 @@
 ## Math
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/sairamnarishetti/leetcode/tree/master/0048-rotate-image) |
 | [0069-sqrtx](https://github.com/sairamnarishetti/leetcode/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/sairamnarishetti/leetcode/tree/master/0070-climbing-stairs) |
 | [3360-stone-removal-game](https://github.com/sairamnarishetti/leetcode/tree/master/3360-stone-removal-game) |
