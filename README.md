@@ -42,6 +42,7 @@
 | [1480-running-sum-of-1d-array](https://github.com/sairamnarishetti/leetcode/tree/master/1480-running-sum-of-1d-array) |
 | [1672-richest-customer-wealth](https://github.com/sairamnarishetti/leetcode/tree/master/1672-richest-customer-wealth) |
 | [1920-build-array-from-permutation](https://github.com/sairamnarishetti/leetcode/tree/master/1920-build-array-from-permutation) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/sairamnarishetti/leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2248-intersection-of-multiple-arrays](https://github.com/sairamnarishetti/leetcode/tree/master/2248-intersection-of-multiple-arrays) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/sairamnarishetti/leetcode/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Prefix Sum
@@ -58,6 +59,7 @@
 | ------- |
 | [0139-word-break](https://github.com/sairamnarishetti/leetcode/tree/master/0139-word-break) |
 | [1844-replace-all-digits-with-characters](https://github.com/sairamnarishetti/leetcode/tree/master/1844-replace-all-digits-with-characters) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/sairamnarishetti/leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/sairamnarishetti/leetcode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [3884-first-matching-character-from-both-ends](https://github.com/sairamnarishetti/leetcode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Simulation
@@ -117,6 +119,7 @@
 | ------- |
 | [0027-remove-element](https://github.com/sairamnarishetti/leetcode/tree/master/0027-remove-element) |
 | [0455-assign-cookies](https://github.com/sairamnarishetti/leetcode/tree/master/0455-assign-cookies) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/sairamnarishetti/leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3884-first-matching-character-from-both-ends](https://github.com/sairamnarishetti/leetcode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Greedy
 |  |
