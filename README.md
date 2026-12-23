@@ -37,6 +37,7 @@
 | [0136-single-number](https://github.com/sairamnarishetti/leetcode/tree/master/0136-single-number) |
 | [0139-word-break](https://github.com/sairamnarishetti/leetcode/tree/master/0139-word-break) |
 | [0152-maximum-product-subarray](https://github.com/sairamnarishetti/leetcode/tree/master/0152-maximum-product-subarray) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/sairamnarishetti/leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0455-assign-cookies](https://github.com/sairamnarishetti/leetcode/tree/master/0455-assign-cookies) |
 | [0717-1-bit-and-2-bit-characters](https://github.com/sairamnarishetti/leetcode/tree/master/0717-1-bit-and-2-bit-characters) |
 | [1480-running-sum-of-1d-array](https://github.com/sairamnarishetti/leetcode/tree/master/1480-running-sum-of-1d-array) |
@@ -93,6 +94,7 @@
 | [0035-search-insert-position](https://github.com/sairamnarishetti/leetcode/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/sairamnarishetti/leetcode/tree/master/0069-sqrtx) |
 | [0098-validate-binary-search-tree](https://github.com/sairamnarishetti/leetcode/tree/master/0098-validate-binary-search-tree) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/sairamnarishetti/leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
 ## Database
 |  |
 | ------- |
@@ -118,6 +120,7 @@
 |  |
 | ------- |
 | [0027-remove-element](https://github.com/sairamnarishetti/leetcode/tree/master/0027-remove-element) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/sairamnarishetti/leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0455-assign-cookies](https://github.com/sairamnarishetti/leetcode/tree/master/0455-assign-cookies) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/sairamnarishetti/leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3884-first-matching-character-from-both-ends](https://github.com/sairamnarishetti/leetcode/tree/master/3884-first-matching-character-from-both-ends) |
@@ -128,6 +131,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0350-intersection-of-two-arrays-ii](https://github.com/sairamnarishetti/leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0455-assign-cookies](https://github.com/sairamnarishetti/leetcode/tree/master/0455-assign-cookies) |
 | [2248-intersection-of-multiple-arrays](https://github.com/sairamnarishetti/leetcode/tree/master/2248-intersection-of-multiple-arrays) |
 ## Quicksort
@@ -138,6 +142,7 @@
 |  |
 | ------- |
 | [0139-word-break](https://github.com/sairamnarishetti/leetcode/tree/master/0139-word-break) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/sairamnarishetti/leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [2248-intersection-of-multiple-arrays](https://github.com/sairamnarishetti/leetcode/tree/master/2248-intersection-of-multiple-arrays) |
 ## Counting
 |  |
