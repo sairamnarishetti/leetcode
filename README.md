@@ -74,6 +74,7 @@
 | [0048-rotate-image](https://github.com/sairamnarishetti/leetcode/tree/master/0048-rotate-image) |
 | [0069-sqrtx](https://github.com/sairamnarishetti/leetcode/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/sairamnarishetti/leetcode/tree/master/0070-climbing-stairs) |
+| [0319-bulb-switcher](https://github.com/sairamnarishetti/leetcode/tree/master/0319-bulb-switcher) |
 | [3360-stone-removal-game](https://github.com/sairamnarishetti/leetcode/tree/master/3360-stone-removal-game) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/sairamnarishetti/leetcode/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Sliding Window
@@ -167,4 +168,8 @@
 |  |
 | ------- |
 | [0139-word-break](https://github.com/sairamnarishetti/leetcode/tree/master/0139-word-break) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/sairamnarishetti/leetcode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
