@@ -38,6 +38,7 @@
 | [0139-word-break](https://github.com/sairamnarishetti/leetcode/tree/master/0139-word-break) |
 | [0152-maximum-product-subarray](https://github.com/sairamnarishetti/leetcode/tree/master/0152-maximum-product-subarray) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/sairamnarishetti/leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0414-third-maximum-number](https://github.com/sairamnarishetti/leetcode/tree/master/0414-third-maximum-number) |
 | [0455-assign-cookies](https://github.com/sairamnarishetti/leetcode/tree/master/0455-assign-cookies) |
 | [0717-1-bit-and-2-bit-characters](https://github.com/sairamnarishetti/leetcode/tree/master/0717-1-bit-and-2-bit-characters) |
 | [1480-running-sum-of-1d-array](https://github.com/sairamnarishetti/leetcode/tree/master/1480-running-sum-of-1d-array) |
@@ -133,6 +134,7 @@
 |  |
 | ------- |
 | [0350-intersection-of-two-arrays-ii](https://github.com/sairamnarishetti/leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0414-third-maximum-number](https://github.com/sairamnarishetti/leetcode/tree/master/0414-third-maximum-number) |
 | [0455-assign-cookies](https://github.com/sairamnarishetti/leetcode/tree/master/0455-assign-cookies) |
 | [2248-intersection-of-multiple-arrays](https://github.com/sairamnarishetti/leetcode/tree/master/2248-intersection-of-multiple-arrays) |
 ## Quicksort
