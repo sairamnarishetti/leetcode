@@ -7,8 +7,8 @@ class Solution:
             else:
                 sm.remove(i)
                 i+=1
-        sm.sort()
-        return sm
+       
+        return sorted(sm)
 
 
 
