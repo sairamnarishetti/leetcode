@@ -6,8 +6,7 @@ class Solution:
                 sm.append(i)
             else:
                 sm.remove(i)
-                i+=1
-       
+                # i+=1
         return sorted(sm)
 
 
