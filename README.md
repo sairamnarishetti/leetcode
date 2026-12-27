@@ -65,12 +65,14 @@
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/sairamnarishetti/leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/sairamnarishetti/leetcode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [3884-first-matching-character-from-both-ends](https://github.com/sairamnarishetti/leetcode/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/sairamnarishetti/leetcode/tree/master/3894-traffic-signal-color) |
 ## Simulation
 |  |
 | ------- |
 | [1920-build-array-from-permutation](https://github.com/sairamnarishetti/leetcode/tree/master/1920-build-array-from-permutation) |
 | [3360-stone-removal-game](https://github.com/sairamnarishetti/leetcode/tree/master/3360-stone-removal-game) |
 | [3842-toggle-light-bulbs](https://github.com/sairamnarishetti/leetcode/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/sairamnarishetti/leetcode/tree/master/3894-traffic-signal-color) |
 ## Math
 |  |
 | ------- |
@@ -80,6 +82,7 @@
 | [0319-bulb-switcher](https://github.com/sairamnarishetti/leetcode/tree/master/0319-bulb-switcher) |
 | [3360-stone-removal-game](https://github.com/sairamnarishetti/leetcode/tree/master/3360-stone-removal-game) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/sairamnarishetti/leetcode/tree/master/3411-maximum-subarray-with-equal-products) |
+| [3894-traffic-signal-color](https://github.com/sairamnarishetti/leetcode/tree/master/3894-traffic-signal-color) |
 ## Sliding Window
 |  |
 | ------- |
