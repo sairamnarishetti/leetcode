@@ -103,6 +103,7 @@
 | [0035-search-insert-position](https://github.com/sairamnarishetti/leetcode/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/sairamnarishetti/leetcode/tree/master/0069-sqrtx) |
 | [0098-validate-binary-search-tree](https://github.com/sairamnarishetti/leetcode/tree/master/0098-validate-binary-search-tree) |
+| [0278-first-bad-version](https://github.com/sairamnarishetti/leetcode/tree/master/0278-first-bad-version) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/sairamnarishetti/leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
 ## Database
 |  |
@@ -189,4 +190,8 @@
 |  |
 | ------- |
 | [1791-find-center-of-star-graph](https://github.com/sairamnarishetti/leetcode/tree/master/1791-find-center-of-star-graph) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/sairamnarishetti/leetcode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
